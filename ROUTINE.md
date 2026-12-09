@@ -10,7 +10,7 @@
 
 1. 오늘 날짜(Asia/Seoul)를 구한다. 이번 주 월요일 날짜를 `WEEK`(YYYY-MM-DD)로, 14일 전 날짜를 `D14`으로 쓴다.
 2. `docs/weekly/WEEK.md`가 이미 있으면 이번 주는 이미 끝난 것이다. 아무것도 바꾸지 말고 끝낸다.
-3. `docs/data/history.json`을 읽는다. **한 번이라도 추천한 항목은 다시 넣지 않는다.** 매주 목록은 지난주와 겹치지 않아야 한다.
+3. `docs/data/history.json`을 읽는다. 지난주에 추천한 항목도 **이번 주에 여전히 가장 많이 늘었다면 다시 넣는다**(빼지 않는다). 그런 항목은 `"repeat": true`로 표시한다. 기준은 오직 "새로 나온 것 중 이번 주에 가장 핫한가"다.
 4. `docs/data/baseline-installed.json`(저장소 주인이 쓰는 플러그인 목록)을 읽는다. "겹침" 판단에 쓴다.
 5. 지난주 숫자 스냅샷을 읽는다(없으면 첫 실행): `docs/data/snapshots/github-stars.json`, `docs/data/snapshots/skills-sh.json`, `docs/data/official-installs.json`.
 
@@ -93,6 +93,7 @@
       "category": "개발 | 백엔드 | 프론트엔드 | 자료 정리 | 토큰 절약 | 기타",
       "released_at": "2026-12-03 (저장소 생성일 또는 마켓플레이스 추가일)",
       "fresh": true,
+      "repeat": false,
       "popularity": {
         "metric": "installs | github_stars",
         "value": 12345,
