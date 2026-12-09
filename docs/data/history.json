@@ -1,3 +1,31 @@
 {
-  "weeks": []
+  "weeks": [
+    {
+      "week": "2026-12-07",
+      "names": [
+        "code-review",
+        "skill-creator",
+        "github",
+        "claude-code-setup",
+        "ralph-loop",
+        "mattpocock-skills",
+        "rust-anything",
+        "fast-anything",
+        "clipy",
+        "Visualize"
+      ],
+      "source_urls": [
+        "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-review",
+        "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator",
+        "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/github",
+        "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup",
+        "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ralph-loop",
+        "https://github.com/mattpocock/skills",
+        "https://github.com/erkamyaman/rust-anything",
+        "https://github.com/EL4CTEO/fast-anything",
+        "https://github.com/clipy-recorder/clipy",
+        "https://github.com/Aaryan1524/Visualize"
+      ]
+    }
+  ]
 }

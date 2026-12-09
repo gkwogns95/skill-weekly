@@ -1,17 +1,227 @@
 {
   "week": "2026-12-07",
-  "generated_at": "2026-12-09T04:30:00Z",
+  "generated_at": "2026-12-09T04:50:00Z",
   "items": [
     {
       "rank": 1,
+      "name": "code-review",
+      "kind": "plugin",
+      "author": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-review",
+      "source_type": "official",
+      "category": "개발",
+      "popularity": {
+        "metric": "installs",
+        "value": 482465,
+        "weekly_delta": null,
+        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
+      },
+      "is_update": false,
+      "summary_ko": "풀 리퀘스트(PR)를 여러 검토 담당이 나눠서 살펴보고, 확신이 높은 문제만 골라 알려 주는 코드 리뷰 플러그인이에요.",
+      "alternatives": [
+        "pr-review-toolkit",
+        "code-simplifier"
+      ],
+      "overlaps_with": [
+        "pr-review-toolkit"
+      ],
+      "has_hooks": false,
+      "plugin_id": "code-review@claude-plugins-official",
+      "skill_names": [],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin install code-review@claude-plugins-official"
+        ]
+      },
+      "caution": "설치 후 /code-review 명령으로 써요."
+    },
+    {
+      "rank": 2,
+      "name": "skill-creator",
+      "kind": "plugin",
+      "author": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator",
+      "source_type": "official",
+      "category": "개발",
+      "popularity": {
+        "metric": "installs",
+        "value": 433098,
+        "weekly_delta": null,
+        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
+      },
+      "is_update": false,
+      "summary_ko": "새 스킬을 처음부터 만들고, 이미 있는 스킬이 잘 동작하는지 시험해서 다듬도록 도와주는 플러그인이에요.",
+      "alternatives": [
+        "plugin-dev"
+      ],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": "skill-creator@claude-plugins-official",
+      "skill_names": [
+        "skill-creator"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin install skill-creator@claude-plugins-official"
+        ]
+      },
+      "caution": ""
+    },
+    {
+      "rank": 3,
+      "name": "github",
+      "kind": "plugin",
+      "author": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/github",
+      "source_type": "official",
+      "category": "개발",
+      "popularity": {
+        "metric": "installs",
+        "value": 347412,
+        "weekly_delta": null,
+        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
+      },
+      "is_update": false,
+      "summary_ko": "GitHub 공식 연결(MCP) 플러그인이에요. 이슈 만들기, PR 관리, 저장소 검색을 Claude 안에서 할 수 있어요.",
+      "alternatives": [
+        "gitlab"
+      ],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": "github@claude-plugins-official",
+      "skill_names": [],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin install github@claude-plugins-official"
+        ]
+      },
+      "caution": "GitHub 계정 인증이 필요해요. 이름 'github'는 공식 마켓플레이스 항목이고 연결(MCP) 방식이라 별도 스킬은 없어요."
+    },
+    {
+      "rank": 4,
+      "name": "claude-code-setup",
+      "kind": "plugin",
+      "author": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup",
+      "source_type": "official",
+      "category": "개발",
+      "popularity": {
+        "metric": "installs",
+        "value": 229263,
+        "weekly_delta": null,
+        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
+      },
+      "is_update": false,
+      "summary_ko": "내 프로젝트를 살펴보고 어울리는 훅·스킬·MCP 서버·서브에이전트 설정을 추천해 주는 플러그인이에요.",
+      "alternatives": [
+        "claude-md-management"
+      ],
+      "overlaps_with": [
+        "claude-md-management"
+      ],
+      "has_hooks": false,
+      "plugin_id": "claude-code-setup@claude-plugins-official",
+      "skill_names": [
+        "claude-automation-recommender"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin install claude-code-setup@claude-plugins-official"
+        ]
+      },
+      "caution": "스킬 이름은 저장소 파일 목록을 직접 확인하지 못해 비워 두었어요."
+    },
+    {
+      "rank": 5,
+      "name": "ralph-loop",
+      "kind": "plugin",
+      "author": "Anthropic",
+      "source_url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ralph-loop",
+      "source_type": "official",
+      "category": "개발",
+      "popularity": {
+        "metric": "installs",
+        "value": 199865,
+        "weekly_delta": null,
+        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
+      },
+      "is_update": false,
+      "summary_ko": "같은 프롬프트로 작업이 끝날 때까지 Claude를 계속 반복 실행하는 '랄프 루프' 방식을 쓰게 해 주는 플러그인이에요.",
+      "alternatives": [
+        "superpowers"
+      ],
+      "overlaps_with": [],
+      "has_hooks": true,
+      "plugin_id": "ralph-loop@claude-plugins-official",
+      "skill_names": [],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin install ralph-loop@claude-plugins-official"
+        ]
+      },
+      "caution": "세션 종료(Stop) 때 훅이 자동 실행돼요. 반복 실행은 토큰을 많이 쓸 수 있으니 반복 횟수를 꼭 제한하세요."
+    },
+    {
+      "rank": 6,
+      "name": "mattpocock-skills",
+      "kind": "plugin",
+      "author": "Matt Pocock",
+      "source_url": "https://github.com/mattpocock/skills",
+      "source_type": "official",
+      "category": "개발",
+      "popularity": {
+        "metric": "installs",
+        "value": 83160,
+        "weekly_delta": null,
+        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
+      },
+      "is_update": false,
+      "summary_ko": "TDD, 코드 리뷰, 명세·티켓 만들기, 도메인 모델링 등 개발 흐름을 잡아 주는 Matt Pocock의 스킬 모음이에요.",
+      "alternatives": [
+        "superpowers",
+        "feature-dev"
+      ],
+      "overlaps_with": [
+        "superpowers",
+        "feature-dev"
+      ],
+      "has_hooks": false,
+      "plugin_id": "mattpocock-skills@claude-plugins-official",
+      "skill_names": [
+        "tdd",
+        "code-review",
+        "grill-me",
+        "to-spec",
+        "to-tickets",
+        "diagnosing-bugs",
+        "domain-modeling",
+        "handoff"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin install mattpocock-skills@claude-plugins-official"
+        ]
+      },
+      "caution": "스킬이 20개 넘게 들어 있어요(일부만 적었어요)."
+    },
+    {
+      "rank": 7,
       "name": "rust-anything",
-      "kind": "skill",
+      "kind": "plugin",
       "author": "erkamyaman",
       "source_url": "https://github.com/erkamyaman/rust-anything",
+      "source_type": "community",
       "category": "개발",
       "popularity": {
         "metric": "github_stars",
-        "value": 15371,
+        "value": 15373,
+        "weekly_delta": null,
         "source": "https://github.com/erkamyaman/rust-anything"
       },
       "is_update": false,
@@ -21,28 +231,29 @@
       ],
       "overlaps_with": [],
       "has_hooks": false,
-      "plugin_id": null,
-      "skill_names": [
-        "rust-anything"
-      ],
+      "plugin_id": "rust-anything@rust-anything",
+      "skill_names": [],
       "install": {
-        "method": "skill",
+        "method": "plugin",
         "commands": [
-          "npx skills add erkamyaman/rust-anything"
+          "claude plugin marketplace add erkamyaman/rust-anything",
+          "claude plugin install rust-anything@rust-anything"
         ]
       },
-      "caution": "스킬만 설치하는 명령이에요. 전체 도구는 README의 cargo/npm 설치를 따로 봐야 해요. 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+      "caution": "별도 프로그램(rust-anything CLI)을 npm이나 cargo로 설치해야 제대로 써요. 나온 지 얼마 안 된 프로젝트예요."
     },
     {
-      "rank": 2,
+      "rank": 8,
       "name": "fast-anything",
-      "kind": "skill",
+      "kind": "plugin",
       "author": "EL4CTEO",
       "source_url": "https://github.com/EL4CTEO/fast-anything",
+      "source_type": "community",
       "category": "개발",
       "popularity": {
         "metric": "github_stars",
-        "value": 7071,
+        "value": 7073,
+        "weekly_delta": null,
         "source": "https://github.com/EL4CTEO/fast-anything"
       },
       "is_update": false,
@@ -53,9 +264,7 @@
       "overlaps_with": [],
       "has_hooks": false,
       "plugin_id": "fast-anything@fast-anything",
-      "skill_names": [
-        "fast-anything"
-      ],
+      "skill_names": [],
       "install": {
         "method": "plugin",
         "commands": [
@@ -63,210 +272,61 @@
           "claude plugin install fast-anything@fast-anything"
         ]
       },
-      "caution": "실제 포팅에는 Rust 설치와 fast-anything 명령어(npm i -g @el4cteo/fast-anything)가 따로 필요해요. 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+      "caution": "npm이나 cargo로 CLI를 따로 설치해야 해요."
     },
     {
-      "rank": 3,
-      "name": "opengame",
-      "kind": "skill",
-      "author": "nexu-io",
-      "source_url": "https://github.com/nexu-io/opengame",
-      "category": "기타",
-      "popularity": {
-        "metric": "github_stars",
-        "value": 6313,
-        "source": "https://github.com/nexu-io/opengame"
-      },
-      "is_update": false,
-      "summary_ko": "AI로 게임을 만들어 주는 스킬과 게임 스튜디오 모음이에요. 게임 제작 흐름을 안내해 줘요.",
-      "alternatives": [],
-      "overlaps_with": [],
-      "has_hooks": false,
-      "plugin_id": null,
-      "skill_names": [
-        "opengame",
-        "openmotion-game"
-      ],
-      "install": {
-        "method": "skill",
-        "commands": []
-      },
-      "caution": "설치 명령이 URL과 --skill 형식이라 자동 명령은 비워 뒀어요. 공식 설치 방법: https://github.com/nexu-io/opengame (스튜디오 실행에는 git clone, npm ci, MCP 설정이 필요해요). 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
-    },
-    {
-      "rank": 4,
-      "name": "100x-engineer-skill",
-      "kind": "skill",
-      "author": "DeadInternetStudios",
-      "source_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "category": "개발",
-      "popularity": {
-        "metric": "github_stars",
-        "value": 5647,
-        "source": "https://github.com/DeadInternetStudios/100x-engineer-skill"
-      },
-      "is_update": false,
-      "summary_ko": "프롬프트를 검증된 코드로 바꿔 주는 개발 스킬 묶음이에요. /100x, /100x-solo, /100x-overnight 같은 여러 모드가 있어요.",
-      "alternatives": [],
-      "overlaps_with": [
-        "superpowers",
-        "feature-dev"
-      ],
-      "has_hooks": false,
-      "plugin_id": null,
-      "skill_names": [
-        "100x",
-        "100x-mockup",
-        "100x-overnight",
-        "100x-wrapup",
-        "100x-solo",
-        "100x-judge",
-        "100x-grind",
-        "100x-status",
-        "100x-continue",
-        "100x-report",
-        "100x-adhd",
-        "100x-setup",
-        "100x-bakeoff"
-      ],
-      "install": {
-        "method": "skill",
-        "commands": []
-      },
-      "caution": "스킬 외에 `100x` 도구도 따로 설치해야 해서 자동 명령은 비워 뒀어요. 공식 설치 방법: https://github.com/DeadInternetStudios/100x-engineer-skill 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
-    },
-    {
-      "rank": 5,
-      "name": "inference-optimisation-skill",
-      "kind": "skill",
-      "author": "sybil-solutions",
-      "source_url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "category": "개발",
-      "popularity": {
-        "metric": "github_stars",
-        "value": 3310,
-        "source": "https://github.com/sybil-solutions/inference-optimisation-skill"
-      },
-      "is_update": false,
-      "summary_ko": "내 컴퓨터에서 돌리는 LLM의 응답 속도를 단계적으로 끌어올리는 방법을 알려 주는 스킬이에요.",
-      "alternatives": [],
-      "overlaps_with": [],
-      "has_hooks": false,
-      "plugin_id": null,
-      "skill_names": [
-        "inference-optimisation"
-      ],
-      "install": {
-        "method": "skill",
-        "commands": []
-      },
-      "caution": "플러그인이 아니라 폴더를 직접 복사하는 방식이라 자동 명령은 비워 뒀어요. 설치 방법: https://github.com/sybil-solutions/inference-optimisation-skill 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
-    },
-    {
-      "rank": 6,
+      "rank": 9,
       "name": "clipy",
       "kind": "plugin",
       "author": "clipy-recorder",
       "source_url": "https://github.com/clipy-recorder/clipy",
-      "category": "기타",
+      "source_type": "community",
+      "category": "자료 정리",
       "popularity": {
         "metric": "github_stars",
         "value": 2224,
+        "weekly_delta": null,
         "source": "https://github.com/clipy-recorder/clipy"
       },
       "is_update": false,
-      "summary_ko": "화면을 녹화하고 말로 설명하면 Claude가 영상을 보고(/watch) 이해하는 플러그인이에요.",
-      "alternatives": [],
+      "summary_ko": "영상(유튜브·Loom·녹화 파일) 링크를 /watch로 주면 Claude가 내용을 보고 질문에 답해 주는 플러그인이에요. 화면 녹화용 플러그인도 따로 있어요.",
+      "alternatives": [
+        "Visualize"
+      ],
       "overlaps_with": [],
       "has_hooks": false,
       "plugin_id": "watch@clipy",
       "skill_names": [
-        "watch",
-        "record"
+        "watch"
       ],
       "install": {
         "method": "plugin",
         "commands": [
           "claude plugin marketplace add clipy-recorder/clipy",
-          "claude plugin install watch@clipy",
-          "claude plugin install record@clipy"
+          "claude plugin install watch@clipy"
         ]
       },
-      "caution": "Clipy 녹화 앱이 따로 필요할 수 있어요. 음성 인식 모델마다 라이선스가 달라요. 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+      "caution": "여기서는 /watch 용 watch 플러그인만 안내해요. 녹화용 clipy-record 플러그인에는 훅이 들어 있어요."
     },
     {
-      "rank": 7,
-      "name": "sprite-stacking",
-      "kind": "skill",
-      "author": "danielwh2",
-      "source_url": "https://github.com/danielwh2/sprite-stacking",
-      "category": "기타",
-      "popularity": {
-        "metric": "github_stars",
-        "value": 2033,
-        "source": "https://github.com/danielwh2/sprite-stacking"
-      },
-      "is_update": false,
-      "summary_ko": "도트 그림 4방향을 올려 쌓아 빙글빙글 돌려 볼 수 있는 가짜 3D 스프라이트를 만들어 주는 스킬이에요.",
-      "alternatives": [],
-      "overlaps_with": [],
-      "has_hooks": false,
-      "plugin_id": null,
-      "skill_names": [
-        "sprite-stacking"
-      ],
-      "install": {
-        "method": "skill",
-        "commands": [
-          "npx skills add danielwh2/sprite-stacking"
-        ]
-      },
-      "caution": "Python과 pillow, numpy가 필요해요. 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
-    },
-    {
-      "rank": 8,
-      "name": "line-art-animation",
-      "kind": "plugin",
-      "author": "JDhruv14",
-      "source_url": "https://github.com/JDhruv14/line-art-animation",
-      "category": "프론트엔드",
-      "popularity": {
-        "metric": "github_stars",
-        "value": 1577,
-        "source": "https://github.com/JDhruv14/line-art-animation"
-      },
-      "is_update": false,
-      "summary_ko": "잉크로 그린 듯한 선 그림 SVG 애니메이션 컴포넌트를 만들어 주는 스킬과 TypeScript 라이브러리예요.",
-      "alternatives": [],
-      "overlaps_with": [
-        "frontend-design"
-      ],
-      "has_hooks": false,
-      "plugin_id": "line-art-animation@line-art-animation-kit",
-      "skill_names": [
-        "line-art-animation"
-      ],
-      "install": {
-        "method": "plugin",
-        "commands": []
-      },
-      "caution": "설치가 저장소를 내려받은 뒤 그 폴더로 하는 방식이라 자동 명령은 비워 뒀어요. 설치 방법: https://github.com/JDhruv14/line-art-animation (Node 22.18 이상 필요). 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
-    },
-    {
-      "rank": 9,
+      "rank": 10,
       "name": "Visualize",
       "kind": "skill",
       "author": "Aaryan1524",
       "source_url": "https://github.com/Aaryan1524/Visualize",
+      "source_type": "community",
       "category": "자료 정리",
       "popularity": {
         "metric": "github_stars",
         "value": 1453,
+        "weekly_delta": null,
         "source": "https://github.com/Aaryan1524/Visualize"
       },
       "is_update": false,
       "summary_ko": "한 줄 요청을 단계별로 넘겨 보는 시각 설명 자료로 바꿔 주는 스킬이에요.",
-      "alternatives": [],
+      "alternatives": [
+        "clipy"
+      ],
       "overlaps_with": [],
       "has_hooks": false,
       "plugin_id": null,
@@ -277,36 +337,8 @@
         "method": "skill",
         "commands": []
       },
-      "caution": "git clone 방식이라 자동 명령은 비워 뒀어요. 설치 방법: https://github.com/Aaryan1524/Visualize 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
-    },
-    {
-      "rank": 10,
-      "name": "skill-distill",
-      "kind": "skill",
-      "author": "sybil-solutions",
-      "source_url": "https://github.com/sybil-solutions/skill-distill",
-      "category": "개발",
-      "popularity": {
-        "metric": "github_stars",
-        "value": 1398,
-        "source": "https://github.com/sybil-solutions/skill-distill"
-      },
-      "is_update": false,
-      "summary_ko": "좋은 작업 세션을 작은 오픈 모델도 따라 할 수 있는 스킬로 정리(증류)해 주는 스킬이에요.",
-      "alternatives": [],
-      "overlaps_with": [
-        "token-shield"
-      ],
-      "has_hooks": false,
-      "plugin_id": null,
-      "skill_names": [
-        "skill-distill"
-      ],
-      "install": {
-        "method": "skill",
-        "commands": []
-      },
-      "caution": "git clone 후 링크를 거는 방식이라 자동 명령은 비워 뒀어요. 설치 방법: https://github.com/sybil-solutions/skill-distill (tmux, Python 필요). 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+      "caution": "설치 방법이 git clone과 npm install이라 이 목록의 허용 형식이 아니에요. 공식 설치 방법: https://github.com/Aaryan1524/Visualize#install"
     }
-  ]
+  ],
+  "notes_ko": "이번 주는 skills.sh에 접속하지 못해(네트워크 제한) 공식 6 · 커뮤니티 4로 채웠어요. 공식은 지난주 스냅샷이 없어 누적 설치 수 기준이에요."
 }
