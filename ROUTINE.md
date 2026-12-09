@@ -29,6 +29,11 @@
 
 - https://skills.sh 순위(스킬 CLI 설치 수 기준). 최근 추세(trending)와 전체 순위를 함께 본다.
 - 보조: 설치 수를 보여 주는 모음 사이트(예: https://claudemarketplaces.com , https://claudepluginhub.com ). 숫자 기준(누적·90일 등)을 `popularity.source`와 `caution`에 적는다.
+- **skills.sh가 열리지 않으면 이 묶음을 건너뛰지 말고** 아래 순서로 대신 찾는다. 찾은 곳을 `popularity.source`에 적는다.
+  1. 웹 검색: `site:skills.sh` 와 `skills.sh most installed` (검색 결과 요약에 나온 설치 수 사용)
+  2. https://claudemarketplaces.com/best/skills 아래 분야별 "Most-installed" 페이지
+  3. https://claudepluginhub.com (주간 설치 수)
+  - 셋 다 실패할 때만 건너뛰고, 그 이유를 페이지에 한 줄로 적는다.
 
 ### 🌱 커뮤니티 — GitHub 새 저장소
 
