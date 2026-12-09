@@ -1,0 +1,11 @@
+{
+  "note": "저장소 주인이 쓰는 플러그인 목록. 클라우드 작업이 '겹침' 판단에 참고한다. 선배들 각자의 비교는 /skill-weekly가 각 PC에서 한다.",
+  "plugins": [
+    "design", "productivity", "data", "cowork-plugin-management", "engineering",
+    "sales", "product-management", "marketing", "finance",
+    "frontend-design", "superpowers", "feature-dev", "pr-review-toolkit", "code-simplifier",
+    "commit-commands", "security-guidance", "context7", "playwright", "typescript-lsp", "pyright-lsp",
+    "claude-md-management", "backend-design", "audit-suite", "token-inspector", "token-shield",
+    "caveman"
+  ]
+}
