@@ -74,7 +74,7 @@
   - `claude plugin install <plugin>@<marketplace>`
   - `npx skills add <owner>/<repo>` (뒤에 `-g` 또는 `--skill <이름>`만)
 - 공식 마켓플레이스(`claude-plugins-official`)에 있는 플러그인은 `claude plugin install <이름>@claude-plugins-official` 한 줄이면 된다.
-- `has_hooks`: 저장소의 `hooks/hooks.json`이나 `plugin.json`의 `hooks`를 읽어서 확인한다.
+- `has_hooks`: 추측하지 말고 확인한다. 파일 목록은 `https://api.github.com/repos/<owner>/<repo>/git/trees/HEAD?recursive=1`(웹 가져오기)로 본다. **추천하는 플러그인 폴더 안에** `hooks/hooks.json`이 있거나, 그 플러그인의 `plugin.json`에 `hooks` 키가 있으면 true. 확인했으면 `caution`에 "훅 여부를 확인하지 못했어요"라고 쓰지 않는다. 정말 확인할 수 없을 때만 그렇게 쓴다.
 - `plugin_id`와 `skill_names`는 저장소의 `marketplace.json`, `plugin.json`, `skills/*/SKILL.md`를 읽어서 정확히 적는다. `/skill-weekly`가 "이미 설치됨" 판단에 쓴다.
 
 ## 5. 저장할 파일
