@@ -62,7 +62,7 @@ https://gkwogns95.github.io/skill-weekly/data/latest.json
 ```
 이번 주(2026-12-14) 추천 10개 — 새로움 6 · 비슷한 것 있음 3 · 이미 설치 1
 
-최근 30일 안에 나온 것 중 지난 7일 동안 가장 빠르게 뜬 순서예요.
+최근 14일 안에 나온 것 중 지난 7일 동안 가장 빠르게 뜬 순서예요.
 
 📈 설치가 빠르게 느는 스킬 (skills.sh)
 1. 🆕 이름 — 카테고리 · 이번 주 설치 +3,200 (누적 8,400) · 12/03 공개
@@ -78,7 +78,8 @@ https://gkwogns95.github.io/skill-weekly/data/latest.json
 
 - `source_type`(skills_sh / community / official)으로 묶고 이 순서로 보여 준다. 빈 묶음은 생략한다. 이 값이 없는 옛 데이터는 묶지 않고 순서대로 보여 준다.
 - 숫자는 **이번 주 증가량(`popularity.weekly_delta`)을 앞에**, 누적(`value`)은 괄호에 쓴다. `weekly_delta_estimated`가 true면 "약 +"로 쓴다. `weekly_delta`가 없으면 누적만 쓴다.
-- `released_at`이 있으면 "MM/DD 공개"로 붙인다.
+- `released_at`이 있으면 "MM/DD 공개"로 붙인다. `fresh`가 true면 이름 앞에 "🔥이번 주 출시"를 붙인다.
+- 맨 위 요약 줄 아래에 데이터 주(`week`)를 적고, 지난번과 같은 주의 목록이면 "아직 이번 주 새 목록이 올라오기 전이에요(매주 월요일 10:30 갱신)"라고 한 줄 알린다.
 
 마지막에 한 줄로 묻는다: "설치할 번호를 알려 주세요 (예: 1, 4). 안 하려면 '안 함'."
 
