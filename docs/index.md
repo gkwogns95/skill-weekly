@@ -6,7 +6,18 @@ title: 주간 Claude 스킬 추천
 
 ## 이번 주 추천
 
-아직 첫 추천이 올라오지 않았어요.
+[2026-12-07 주 추천 보기](weekly/2026-12-07.html)
+
+1. rust-anything — 기존 앱을 Rust로 한 조각씩 옮기고, 매 단계마다 원본과 결과가 같은지 확인해 주는 스킬이에요.
+2. fast-anything — 앱 전체를 다시 쓰지 않고, 느린 5% 부분만 찾아 Rust로 바꿔 빠르게 만들어 주는 플러그인이에요.
+3. opengame — AI로 게임을 만들어 주는 스킬과 게임 스튜디오 모음이에요. 게임 제작 흐름을 안내해 줘요.
+4. 100x-engineer-skill — 프롬프트를 검증된 코드로 바꿔 주는 개발 스킬 묶음이에요. /100x, /100x-solo, /100x-overnight 같은 여러 모드가 있어요.
+5. inference-optimisation-skill — 내 컴퓨터에서 돌리는 LLM의 응답 속도를 단계적으로 끌어올리는 방법을 알려 주는 스킬이에요.
+6. clipy — 화면을 녹화하고 말로 설명하면 Claude가 영상을 보고(/watch) 이해하는 플러그인이에요.
+7. sprite-stacking — 도트 그림 4방향을 올려 쌓아 빙글빙글 돌려 볼 수 있는 가짜 3D 스프라이트를 만들어 주는 스킬이에요.
+8. line-art-animation — 잉크로 그린 듯한 선 그림 SVG 애니메이션 컴포넌트를 만들어 주는 스킬과 TypeScript 라이브러리예요.
+9. Visualize — 한 줄 요청을 단계별로 넘겨 보는 시각 설명 자료로 바꿔 주는 스킬이에요.
+10. skill-distill — 좋은 작업 세션을 작은 오픈 모델도 따라 할 수 있는 스킬로 정리(증류)해 주는 스킬이에요.
 
 ## 내 PC와 비교해서 설치하기
 
@@ -31,6 +42,7 @@ claude plugin install skill-weekly@skill-weekly
 ## 지난 추천
 
 <!-- 최신 주가 맨 위 -->
+- [2026-12-07](weekly/2026-12-07.html)
 
 ## 알아두기
 

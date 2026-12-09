@@ -1,5 +1,312 @@
 {
-  "week": null,
-  "generated_at": null,
-  "items": []
+  "week": "2026-12-07",
+  "generated_at": "2026-12-09T04:30:00Z",
+  "items": [
+    {
+      "rank": 1,
+      "name": "rust-anything",
+      "kind": "skill",
+      "author": "erkamyaman",
+      "source_url": "https://github.com/erkamyaman/rust-anything",
+      "category": "개발",
+      "popularity": {
+        "metric": "github_stars",
+        "value": 15371,
+        "source": "https://github.com/erkamyaman/rust-anything"
+      },
+      "is_update": false,
+      "summary_ko": "기존 앱을 Rust로 한 조각씩 옮기고, 매 단계마다 원본과 결과가 같은지 확인해 주는 스킬이에요.",
+      "alternatives": [
+        "fast-anything"
+      ],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": null,
+      "skill_names": [
+        "rust-anything"
+      ],
+      "install": {
+        "method": "skill",
+        "commands": [
+          "npx skills add erkamyaman/rust-anything"
+        ]
+      },
+      "caution": "스킬만 설치하는 명령이에요. 전체 도구는 README의 cargo/npm 설치를 따로 봐야 해요. 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+    },
+    {
+      "rank": 2,
+      "name": "fast-anything",
+      "kind": "skill",
+      "author": "EL4CTEO",
+      "source_url": "https://github.com/EL4CTEO/fast-anything",
+      "category": "개발",
+      "popularity": {
+        "metric": "github_stars",
+        "value": 7071,
+        "source": "https://github.com/EL4CTEO/fast-anything"
+      },
+      "is_update": false,
+      "summary_ko": "앱 전체를 다시 쓰지 않고, 느린 5% 부분만 찾아 Rust로 바꿔 빠르게 만들어 주는 플러그인이에요.",
+      "alternatives": [
+        "rust-anything"
+      ],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": "fast-anything@fast-anything",
+      "skill_names": [
+        "fast-anything"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin marketplace add EL4CTEO/fast-anything",
+          "claude plugin install fast-anything@fast-anything"
+        ]
+      },
+      "caution": "실제 포팅에는 Rust 설치와 fast-anything 명령어(npm i -g @el4cteo/fast-anything)가 따로 필요해요. 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+    },
+    {
+      "rank": 3,
+      "name": "opengame",
+      "kind": "skill",
+      "author": "nexu-io",
+      "source_url": "https://github.com/nexu-io/opengame",
+      "category": "기타",
+      "popularity": {
+        "metric": "github_stars",
+        "value": 6313,
+        "source": "https://github.com/nexu-io/opengame"
+      },
+      "is_update": false,
+      "summary_ko": "AI로 게임을 만들어 주는 스킬과 게임 스튜디오 모음이에요. 게임 제작 흐름을 안내해 줘요.",
+      "alternatives": [],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": null,
+      "skill_names": [
+        "opengame",
+        "openmotion-game"
+      ],
+      "install": {
+        "method": "skill",
+        "commands": []
+      },
+      "caution": "설치 명령이 URL과 --skill 형식이라 자동 명령은 비워 뒀어요. 공식 설치 방법: https://github.com/nexu-io/opengame (스튜디오 실행에는 git clone, npm ci, MCP 설정이 필요해요). 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+    },
+    {
+      "rank": 4,
+      "name": "100x-engineer-skill",
+      "kind": "skill",
+      "author": "DeadInternetStudios",
+      "source_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "category": "개발",
+      "popularity": {
+        "metric": "github_stars",
+        "value": 5647,
+        "source": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+      },
+      "is_update": false,
+      "summary_ko": "프롬프트를 검증된 코드로 바꿔 주는 개발 스킬 묶음이에요. /100x, /100x-solo, /100x-overnight 같은 여러 모드가 있어요.",
+      "alternatives": [],
+      "overlaps_with": [
+        "superpowers",
+        "feature-dev"
+      ],
+      "has_hooks": false,
+      "plugin_id": null,
+      "skill_names": [
+        "100x",
+        "100x-mockup",
+        "100x-overnight",
+        "100x-wrapup",
+        "100x-solo",
+        "100x-judge",
+        "100x-grind",
+        "100x-status",
+        "100x-continue",
+        "100x-report",
+        "100x-adhd",
+        "100x-setup",
+        "100x-bakeoff"
+      ],
+      "install": {
+        "method": "skill",
+        "commands": []
+      },
+      "caution": "스킬 외에 `100x` 도구도 따로 설치해야 해서 자동 명령은 비워 뒀어요. 공식 설치 방법: https://github.com/DeadInternetStudios/100x-engineer-skill 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+    },
+    {
+      "rank": 5,
+      "name": "inference-optimisation-skill",
+      "kind": "skill",
+      "author": "sybil-solutions",
+      "source_url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "category": "개발",
+      "popularity": {
+        "metric": "github_stars",
+        "value": 3310,
+        "source": "https://github.com/sybil-solutions/inference-optimisation-skill"
+      },
+      "is_update": false,
+      "summary_ko": "내 컴퓨터에서 돌리는 LLM의 응답 속도를 단계적으로 끌어올리는 방법을 알려 주는 스킬이에요.",
+      "alternatives": [],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": null,
+      "skill_names": [
+        "inference-optimisation"
+      ],
+      "install": {
+        "method": "skill",
+        "commands": []
+      },
+      "caution": "플러그인이 아니라 폴더를 직접 복사하는 방식이라 자동 명령은 비워 뒀어요. 설치 방법: https://github.com/sybil-solutions/inference-optimisation-skill 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+    },
+    {
+      "rank": 6,
+      "name": "clipy",
+      "kind": "plugin",
+      "author": "clipy-recorder",
+      "source_url": "https://github.com/clipy-recorder/clipy",
+      "category": "기타",
+      "popularity": {
+        "metric": "github_stars",
+        "value": 2224,
+        "source": "https://github.com/clipy-recorder/clipy"
+      },
+      "is_update": false,
+      "summary_ko": "화면을 녹화하고 말로 설명하면 Claude가 영상을 보고(/watch) 이해하는 플러그인이에요.",
+      "alternatives": [],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": "watch@clipy",
+      "skill_names": [
+        "watch",
+        "record"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin marketplace add clipy-recorder/clipy",
+          "claude plugin install watch@clipy",
+          "claude plugin install record@clipy"
+        ]
+      },
+      "caution": "Clipy 녹화 앱이 따로 필요할 수 있어요. 음성 인식 모델마다 라이선스가 달라요. 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+    },
+    {
+      "rank": 7,
+      "name": "sprite-stacking",
+      "kind": "skill",
+      "author": "danielwh2",
+      "source_url": "https://github.com/danielwh2/sprite-stacking",
+      "category": "기타",
+      "popularity": {
+        "metric": "github_stars",
+        "value": 2033,
+        "source": "https://github.com/danielwh2/sprite-stacking"
+      },
+      "is_update": false,
+      "summary_ko": "도트 그림 4방향을 올려 쌓아 빙글빙글 돌려 볼 수 있는 가짜 3D 스프라이트를 만들어 주는 스킬이에요.",
+      "alternatives": [],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": null,
+      "skill_names": [
+        "sprite-stacking"
+      ],
+      "install": {
+        "method": "skill",
+        "commands": [
+          "npx skills add danielwh2/sprite-stacking"
+        ]
+      },
+      "caution": "Python과 pillow, numpy가 필요해요. 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+    },
+    {
+      "rank": 8,
+      "name": "line-art-animation",
+      "kind": "plugin",
+      "author": "JDhruv14",
+      "source_url": "https://github.com/JDhruv14/line-art-animation",
+      "category": "프론트엔드",
+      "popularity": {
+        "metric": "github_stars",
+        "value": 1577,
+        "source": "https://github.com/JDhruv14/line-art-animation"
+      },
+      "is_update": false,
+      "summary_ko": "잉크로 그린 듯한 선 그림 SVG 애니메이션 컴포넌트를 만들어 주는 스킬과 TypeScript 라이브러리예요.",
+      "alternatives": [],
+      "overlaps_with": [
+        "frontend-design"
+      ],
+      "has_hooks": false,
+      "plugin_id": "line-art-animation@line-art-animation-kit",
+      "skill_names": [
+        "line-art-animation"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": []
+      },
+      "caution": "설치가 저장소를 내려받은 뒤 그 폴더로 하는 방식이라 자동 명령은 비워 뒀어요. 설치 방법: https://github.com/JDhruv14/line-art-animation (Node 22.18 이상 필요). 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+    },
+    {
+      "rank": 9,
+      "name": "Visualize",
+      "kind": "skill",
+      "author": "Aaryan1524",
+      "source_url": "https://github.com/Aaryan1524/Visualize",
+      "category": "자료 정리",
+      "popularity": {
+        "metric": "github_stars",
+        "value": 1453,
+        "source": "https://github.com/Aaryan1524/Visualize"
+      },
+      "is_update": false,
+      "summary_ko": "한 줄 요청을 단계별로 넘겨 보는 시각 설명 자료로 바꿔 주는 스킬이에요.",
+      "alternatives": [],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": null,
+      "skill_names": [
+        "visualize"
+      ],
+      "install": {
+        "method": "skill",
+        "commands": []
+      },
+      "caution": "git clone 방식이라 자동 명령은 비워 뒀어요. 설치 방법: https://github.com/Aaryan1524/Visualize 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+    },
+    {
+      "rank": 10,
+      "name": "skill-distill",
+      "kind": "skill",
+      "author": "sybil-solutions",
+      "source_url": "https://github.com/sybil-solutions/skill-distill",
+      "category": "개발",
+      "popularity": {
+        "metric": "github_stars",
+        "value": 1398,
+        "source": "https://github.com/sybil-solutions/skill-distill"
+      },
+      "is_update": false,
+      "summary_ko": "좋은 작업 세션을 작은 오픈 모델도 따라 할 수 있는 스킬로 정리(증류)해 주는 스킬이에요.",
+      "alternatives": [],
+      "overlaps_with": [
+        "token-shield"
+      ],
+      "has_hooks": false,
+      "plugin_id": null,
+      "skill_names": [
+        "skill-distill"
+      ],
+      "install": {
+        "method": "skill",
+        "commands": []
+      },
+      "caution": "git clone 후 링크를 거는 방식이라 자동 명령은 비워 뒀어요. 설치 방법: https://github.com/sybil-solutions/skill-distill (tmux, Python 필요). 훅(자동 실행) 여부는 README에서 확인하지 못했어요."
+    }
+  ]
 }

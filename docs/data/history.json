@@ -1,3 +1,31 @@
 {
-  "weeks": []
+  "weeks": [
+    {
+      "week": "2026-12-07",
+      "names": [
+        "rust-anything",
+        "fast-anything",
+        "opengame",
+        "100x-engineer-skill",
+        "inference-optimisation-skill",
+        "clipy",
+        "sprite-stacking",
+        "line-art-animation",
+        "Visualize",
+        "skill-distill"
+      ],
+      "source_urls": [
+        "https://github.com/erkamyaman/rust-anything",
+        "https://github.com/EL4CTEO/fast-anything",
+        "https://github.com/nexu-io/opengame",
+        "https://github.com/DeadInternetStudios/100x-engineer-skill",
+        "https://github.com/sybil-solutions/inference-optimisation-skill",
+        "https://github.com/clipy-recorder/clipy",
+        "https://github.com/danielwh2/sprite-stacking",
+        "https://github.com/JDhruv14/line-art-animation",
+        "https://github.com/Aaryan1524/Visualize",
+        "https://github.com/sybil-solutions/skill-distill"
+      ]
+    }
+  ]
 }
