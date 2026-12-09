@@ -1,3 +1,31 @@
 {
-  "weeks": []
+  "weeks": [
+    {
+      "week": "2026-12-07",
+      "names": [
+        "3D 모델링 엔진",
+        "opengame",
+        "nanolize",
+        "clara",
+        "make-the-film",
+        "walle",
+        "unprompted",
+        "inkworks",
+        "go-anything",
+        "ratchet"
+      ],
+      "source_urls": [
+        "https://github.com/wrong-nebula/sculta",
+        "https://github.com/nexu-io/opengame",
+        "https://github.com/NVlabs/nanolize",
+        "https://github.com/sherwinvishesh/clara",
+        "https://github.com/JamesDimachkie/make-the-film",
+        "https://github.com/sidharthrajaram/walle",
+        "https://github.com/mocasus/unprompted",
+        "https://github.com/Moh4696/inkworks-skill",
+        "https://github.com/boracomet/go-anything",
+        "https://github.com/itsthecsguy/ratchet"
+      ]
+    }
+  ]
 }

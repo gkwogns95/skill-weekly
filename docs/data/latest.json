@@ -1,344 +1,424 @@
 {
   "week": "2026-12-07",
-  "generated_at": "2026-12-09T04:50:00Z",
+  "generated_at": "2026-12-09T06:00:00Z",
   "items": [
     {
       "rank": 1,
-      "name": "code-review",
-      "kind": "plugin",
-      "author": "Anthropic",
-      "source_url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-review",
-      "source_type": "official",
-      "category": "개발",
-      "popularity": {
-        "metric": "installs",
-        "value": 482465,
-        "weekly_delta": null,
-        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
-      },
-      "is_update": false,
-      "summary_ko": "풀 리퀘스트(PR)를 여러 검토 담당이 나눠서 살펴보고, 확신이 높은 문제만 골라 알려 주는 코드 리뷰 플러그인이에요.",
-      "alternatives": [
-        "pr-review-toolkit",
-        "code-simplifier"
-      ],
-      "overlaps_with": [
-        "pr-review-toolkit"
-      ],
-      "has_hooks": false,
-      "plugin_id": "code-review@claude-plugins-official",
-      "skill_names": [],
-      "install": {
-        "method": "plugin",
-        "commands": [
-          "claude plugin install code-review@claude-plugins-official"
-        ]
-      },
-      "caution": "설치 후 /code-review 명령으로 써요."
-    },
-    {
-      "rank": 2,
-      "name": "skill-creator",
-      "kind": "plugin",
-      "author": "Anthropic",
-      "source_url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator",
-      "source_type": "official",
-      "category": "개발",
-      "popularity": {
-        "metric": "installs",
-        "value": 433098,
-        "weekly_delta": null,
-        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
-      },
-      "is_update": false,
-      "summary_ko": "새 스킬을 처음부터 만들고, 이미 있는 스킬이 잘 동작하는지 시험해서 다듬도록 도와주는 플러그인이에요.",
-      "alternatives": [
-        "plugin-dev"
-      ],
-      "overlaps_with": [],
-      "has_hooks": false,
-      "plugin_id": "skill-creator@claude-plugins-official",
-      "skill_names": [
-        "skill-creator"
-      ],
-      "install": {
-        "method": "plugin",
-        "commands": [
-          "claude plugin install skill-creator@claude-plugins-official"
-        ]
-      },
-      "caution": ""
-    },
-    {
-      "rank": 3,
-      "name": "github",
-      "kind": "plugin",
-      "author": "Anthropic",
-      "source_url": "https://github.com/anthropics/claude-plugins-public/tree/main/external_plugins/github",
-      "source_type": "official",
-      "category": "개발",
-      "popularity": {
-        "metric": "installs",
-        "value": 347412,
-        "weekly_delta": null,
-        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
-      },
-      "is_update": false,
-      "summary_ko": "GitHub 공식 연결(MCP) 플러그인이에요. 이슈 만들기, PR 관리, 저장소 검색을 Claude 안에서 할 수 있어요.",
-      "alternatives": [
-        "gitlab"
-      ],
-      "overlaps_with": [],
-      "has_hooks": false,
-      "plugin_id": "github@claude-plugins-official",
-      "skill_names": [],
-      "install": {
-        "method": "plugin",
-        "commands": [
-          "claude plugin install github@claude-plugins-official"
-        ]
-      },
-      "caution": "GitHub 계정 인증이 필요해요. 이름 'github'는 공식 마켓플레이스 항목이고 연결(MCP) 방식이라 별도 스킬은 없어요."
-    },
-    {
-      "rank": 4,
-      "name": "claude-code-setup",
-      "kind": "plugin",
-      "author": "Anthropic",
-      "source_url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-code-setup",
-      "source_type": "official",
-      "category": "개발",
-      "popularity": {
-        "metric": "installs",
-        "value": 229263,
-        "weekly_delta": null,
-        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
-      },
-      "is_update": false,
-      "summary_ko": "내 프로젝트를 살펴보고 어울리는 훅·스킬·MCP 서버·서브에이전트 설정을 추천해 주는 플러그인이에요.",
-      "alternatives": [
-        "claude-md-management"
-      ],
-      "overlaps_with": [
-        "claude-md-management"
-      ],
-      "has_hooks": false,
-      "plugin_id": "claude-code-setup@claude-plugins-official",
-      "skill_names": [
-        "claude-automation-recommender"
-      ],
-      "install": {
-        "method": "plugin",
-        "commands": [
-          "claude plugin install claude-code-setup@claude-plugins-official"
-        ]
-      },
-      "caution": "스킬 이름은 저장소 파일 목록을 직접 확인하지 못해 비워 두었어요."
-    },
-    {
-      "rank": 5,
-      "name": "ralph-loop",
-      "kind": "plugin",
-      "author": "Anthropic",
-      "source_url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/ralph-loop",
-      "source_type": "official",
-      "category": "개발",
-      "popularity": {
-        "metric": "installs",
-        "value": 199865,
-        "weekly_delta": null,
-        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
-      },
-      "is_update": false,
-      "summary_ko": "같은 프롬프트로 작업이 끝날 때까지 Claude를 계속 반복 실행하는 '랄프 루프' 방식을 쓰게 해 주는 플러그인이에요.",
-      "alternatives": [
-        "superpowers"
-      ],
-      "overlaps_with": [],
-      "has_hooks": true,
-      "plugin_id": "ralph-loop@claude-plugins-official",
-      "skill_names": [],
-      "install": {
-        "method": "plugin",
-        "commands": [
-          "claude plugin install ralph-loop@claude-plugins-official"
-        ]
-      },
-      "caution": "세션 종료(Stop) 때 훅이 자동 실행돼요. 반복 실행은 토큰을 많이 쓸 수 있으니 반복 횟수를 꼭 제한하세요."
-    },
-    {
-      "rank": 6,
-      "name": "mattpocock-skills",
-      "kind": "plugin",
-      "author": "Matt Pocock",
-      "source_url": "https://github.com/mattpocock/skills",
-      "source_type": "official",
-      "category": "개발",
-      "popularity": {
-        "metric": "installs",
-        "value": 83160,
-        "weekly_delta": null,
-        "source": "https://raw.githubusercontent.com/anthropics/claude-plugins-official/stats/stats/plugin-installs.json"
-      },
-      "is_update": false,
-      "summary_ko": "TDD, 코드 리뷰, 명세·티켓 만들기, 도메인 모델링 등 개발 흐름을 잡아 주는 Matt Pocock의 스킬 모음이에요.",
-      "alternatives": [
-        "superpowers",
-        "feature-dev"
-      ],
-      "overlaps_with": [
-        "superpowers",
-        "feature-dev"
-      ],
-      "has_hooks": false,
-      "plugin_id": "mattpocock-skills@claude-plugins-official",
-      "skill_names": [
-        "tdd",
-        "code-review",
-        "grill-me",
-        "to-spec",
-        "to-tickets",
-        "diagnosing-bugs",
-        "domain-modeling",
-        "handoff"
-      ],
-      "install": {
-        "method": "plugin",
-        "commands": [
-          "claude plugin install mattpocock-skills@claude-plugins-official"
-        ]
-      },
-      "caution": "스킬이 20개 넘게 들어 있어요(일부만 적었어요)."
-    },
-    {
-      "rank": 7,
-      "name": "rust-anything",
-      "kind": "plugin",
-      "author": "erkamyaman",
-      "source_url": "https://github.com/erkamyaman/rust-anything",
-      "source_type": "community",
-      "category": "개발",
-      "popularity": {
-        "metric": "github_stars",
-        "value": 15373,
-        "weekly_delta": null,
-        "source": "https://github.com/erkamyaman/rust-anything"
-      },
-      "is_update": false,
-      "summary_ko": "기존 앱을 Rust로 한 조각씩 옮기고, 매 단계마다 원본과 결과가 같은지 확인해 주는 스킬이에요.",
-      "alternatives": [
-        "fast-anything"
-      ],
-      "overlaps_with": [],
-      "has_hooks": false,
-      "plugin_id": "rust-anything@rust-anything",
-      "skill_names": [],
-      "install": {
-        "method": "plugin",
-        "commands": [
-          "claude plugin marketplace add erkamyaman/rust-anything",
-          "claude plugin install rust-anything@rust-anything"
-        ]
-      },
-      "caution": "별도 프로그램(rust-anything CLI)을 npm이나 cargo로 설치해야 제대로 써요. 나온 지 얼마 안 된 프로젝트예요."
-    },
-    {
-      "rank": 8,
-      "name": "fast-anything",
-      "kind": "plugin",
-      "author": "EL4CTEO",
-      "source_url": "https://github.com/EL4CTEO/fast-anything",
-      "source_type": "community",
-      "category": "개발",
-      "popularity": {
-        "metric": "github_stars",
-        "value": 7073,
-        "weekly_delta": null,
-        "source": "https://github.com/EL4CTEO/fast-anything"
-      },
-      "is_update": false,
-      "summary_ko": "앱 전체를 다시 쓰지 않고, 느린 5% 부분만 찾아 Rust로 바꿔 빠르게 만들어 주는 플러그인이에요.",
-      "alternatives": [
-        "rust-anything"
-      ],
-      "overlaps_with": [],
-      "has_hooks": false,
-      "plugin_id": "fast-anything@fast-anything",
-      "skill_names": [],
-      "install": {
-        "method": "plugin",
-        "commands": [
-          "claude plugin marketplace add EL4CTEO/fast-anything",
-          "claude plugin install fast-anything@fast-anything"
-        ]
-      },
-      "caution": "npm이나 cargo로 CLI를 따로 설치해야 해요."
-    },
-    {
-      "rank": 9,
-      "name": "clipy",
-      "kind": "plugin",
-      "author": "clipy-recorder",
-      "source_url": "https://github.com/clipy-recorder/clipy",
-      "source_type": "community",
-      "category": "자료 정리",
-      "popularity": {
-        "metric": "github_stars",
-        "value": 2224,
-        "weekly_delta": null,
-        "source": "https://github.com/clipy-recorder/clipy"
-      },
-      "is_update": false,
-      "summary_ko": "영상(유튜브·Loom·녹화 파일) 링크를 /watch로 주면 Claude가 내용을 보고 질문에 답해 주는 플러그인이에요. 화면 녹화용 플러그인도 따로 있어요.",
-      "alternatives": [
-        "Visualize"
-      ],
-      "overlaps_with": [],
-      "has_hooks": false,
-      "plugin_id": "watch@clipy",
-      "skill_names": [
-        "watch"
-      ],
-      "install": {
-        "method": "plugin",
-        "commands": [
-          "claude plugin marketplace add clipy-recorder/clipy",
-          "claude plugin install watch@clipy"
-        ]
-      },
-      "caution": "여기서는 /watch 용 watch 플러그인만 안내해요. 녹화용 clipy-record 플러그인에는 훅이 들어 있어요."
-    },
-    {
-      "rank": 10,
-      "name": "Visualize",
+      "name": "3D 모델링 엔진",
       "kind": "skill",
-      "author": "Aaryan1524",
-      "source_url": "https://github.com/Aaryan1524/Visualize",
+      "author": "wrong-nebula",
+      "source_url": "https://github.com/wrong-nebula/sculta",
       "source_type": "community",
-      "category": "자료 정리",
+      "category": "기타",
+      "released_at": "2026-12-02",
+      "fresh": true,
+      "repeat": false,
       "popularity": {
         "metric": "github_stars",
-        "value": 1453,
-        "weekly_delta": null,
-        "source": "https://github.com/Aaryan1524/Visualize"
+        "value": 14267,
+        "weekly_delta": 14267,
+        "weekly_delta_estimated": true,
+        "source": "https://github.com/wrong-nebula/sculta"
       },
       "is_update": false,
-      "summary_ko": "한 줄 요청을 단계별로 넘겨 보는 시각 설명 자료로 바꿔 주는 스킬이에요.",
+      "summary_ko": "AI가 3D 모델을 만들 수 있게 해 주는 아주 작은(약 1MB) 3D 모델링 도구예요. 명령줄과 MCP 서버로 쓰고, 무거운 Blender 없이 3D 형상을 만들고 파일로 내보내요.",
       "alternatives": [
-        "clipy"
+        "Blender 헤드리스 모드",
+        "Blender MCP 서버"
       ],
       "overlaps_with": [],
       "has_hooks": false,
       "plugin_id": null,
       "skill_names": [
-        "visualize"
+        "sculta"
       ],
       "install": {
         "method": "skill",
-        "commands": []
+        "commands": [
+          "npx skills add wrong-nebula/sculta"
+        ]
       },
-      "caution": "설치 방법이 git clone과 npm install이라 이 목록의 허용 형식이 아니에요. 공식 설치 방법: https://github.com/Aaryan1524/Visualize#install"
+      "caution": "7일 만에 스타가 폭증해 숫자가 정확한지 확인하기 어려워요. 라이선스가 GPL-3.0이라 상업적으로 쓸 때는 조건을 확인하세요."
+    },
+    {
+      "rank": 2,
+      "name": "opengame",
+      "kind": "skill",
+      "author": "nexu-io",
+      "source_url": "https://github.com/nexu-io/opengame",
+      "source_type": "community",
+      "category": "기타",
+      "released_at": "2026-11-25",
+      "fresh": false,
+      "repeat": false,
+      "popularity": {
+        "metric": "github_stars",
+        "value": 6326,
+        "weekly_delta": 3163,
+        "weekly_delta_estimated": true,
+        "source": "https://github.com/nexu-io/opengame"
+      },
+      "is_update": false,
+      "summary_ko": "코딩 에이전트로 Unity·Unreal 같은 게임을 만들고, 모바일 미니게임과 광고 게임까지 내보내도록 돕는 스킬 모음이에요. 따라 만들어 볼 수 있는 예제 게임이 많아요.",
+      "alternatives": [
+        "Unity MCP",
+        "Godot 관련 스킬"
+      ],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": null,
+      "skill_names": [
+        "8-bit-orbit-video-template",
+        "ad-creative",
+        "add-byok-provider",
+        "after-hours-editorial-template",
+        "agent-browser",
+        "ai-music-album",
+        "algorithmic-art",
+        "animate",
+        "apple-hig",
+        "article-magazine"
+      ],
+      "install": {
+        "method": "skill",
+        "commands": [
+          "npx skills add nexu-io/opengame"
+        ]
+      },
+      "caution": "스킬이 매우 많이 들어 있어요(100개 이상). 게임 분야 전용이라 일반 개발에는 필요 없을 수 있어요."
+    },
+    {
+      "rank": 3,
+      "name": "nanolize",
+      "kind": "plugin",
+      "author": "NVlabs",
+      "source_url": "https://github.com/NVlabs/nanolize",
+      "source_type": "community",
+      "category": "토큰 절약",
+      "released_at": "2026-12-04",
+      "fresh": true,
+      "repeat": false,
+      "popularity": {
+        "metric": "github_stars",
+        "value": 548,
+        "weekly_delta": 548,
+        "weekly_delta_estimated": true,
+        "source": "https://github.com/NVlabs/nanolize"
+      },
+      "is_update": false,
+      "summary_ko": "저장소 전체를 '절반 크기의 코드'로 줄여 주는 플러그인이에요. 선택한 동작은 그대로 지키면서 코드를 간결하게 정리해요. 코드가 줄면 AI가 읽는 토큰도 줄어요.",
+      "alternatives": [
+        "code-simplifier",
+        "simplify 스킬"
+      ],
+      "overlaps_with": [
+        "code-simplifier",
+        "pr-review-toolkit"
+      ],
+      "has_hooks": false,
+      "plugin_id": "nanolize@nanolize",
+      "skill_names": [
+        "nanolize",
+        "nanolize-run",
+        "simplify-code"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin marketplace add NVlabs/nanolize",
+          "claude plugin install nanolize@nanolize"
+        ]
+      },
+      "caution": "코드를 많이 바꾸는 도구라 꼭 새 브랜치에서 쓰고 결과를 확인하세요."
+    },
+    {
+      "rank": 4,
+      "name": "clara",
+      "kind": "plugin",
+      "author": "sherwinvishesh",
+      "source_url": "https://github.com/sherwinvishesh/clara",
+      "source_type": "community",
+      "category": "개발",
+      "released_at": "2026-11-26",
+      "fresh": false,
+      "repeat": false,
+      "popularity": {
+        "metric": "github_stars",
+        "value": 999,
+        "weekly_delta": 538,
+        "weekly_delta_estimated": true,
+        "source": "https://github.com/sherwinvishesh/clara"
+      },
+      "is_update": false,
+      "summary_ko": "프로젝트 보드를 저장소 안 Markdown 파일로 관리하는 프로젝트 관리 플러그인이에요. 사람은 명령줄·웹 보드로, AI는 MCP로 같은 보드를 써요. 계획·다음 할 일·리뷰·스탠드업 스킬이 들어 있어요.",
+      "alternatives": [
+        "Linear",
+        "Jira",
+        "engineering 플러그인의 standup"
+      ],
+      "overlaps_with": [
+        "engineering",
+        "product-management"
+      ],
+      "has_hooks": true,
+      "plugin_id": "clara@clara",
+      "skill_names": [
+        "clara",
+        "next",
+        "plan",
+        "review",
+        "standup"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin marketplace add sherwinvishesh/clara",
+          "claude plugin install clara@clara"
+        ]
+      },
+      "caution": "세션 시작 때 PC에서 코드를 자동 실행하는 훅이 있어요. 설치 전에 저장소 내용을 확인하세요."
+    },
+    {
+      "rank": 5,
+      "name": "make-the-film",
+      "kind": "skill",
+      "author": "JamesDimachkie",
+      "source_url": "https://github.com/JamesDimachkie/make-the-film",
+      "source_type": "community",
+      "category": "기타",
+      "released_at": "2026-11-29",
+      "fresh": false,
+      "repeat": false,
+      "popularity": {
+        "metric": "github_stars",
+        "value": 730,
+        "weekly_delta": 511,
+        "weekly_delta_estimated": true,
+        "source": "https://github.com/JamesDimachkie/make-the-film"
+      },
+      "is_update": false,
+      "summary_ko": "코딩 에이전트가 한 줄 아이디어로 짧은 영화·모션 영상을 코드로 만들게 하는 스킬이에요. 화면과 소리를 맞춰서 만들어요.",
+      "alternatives": [
+        "Remotion 관련 스킬"
+      ],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": null,
+      "skill_names": [
+        "make-the-film"
+      ],
+      "install": {
+        "method": "skill",
+        "commands": [
+          "npx skills add JamesDimachkie/make-the-film"
+        ]
+      },
+      "caution": "영상 분야 전용 스킬이에요. ffmpeg 같은 도구가 PC에 필요할 수 있어요."
+    },
+    {
+      "rank": 6,
+      "name": "walle",
+      "kind": "plugin",
+      "author": "sidharthrajaram",
+      "source_url": "https://github.com/sidharthrajaram/walle",
+      "source_type": "community",
+      "category": "개발",
+      "released_at": "2026-12-01",
+      "fresh": false,
+      "repeat": false,
+      "popularity": {
+        "metric": "github_stars",
+        "value": 578,
+        "weekly_delta": 506,
+        "weekly_delta_estimated": true,
+        "source": "https://github.com/sidharthrajaram/walle"
+      },
+      "is_update": false,
+      "summary_ko": "Claude Code와 Codex가 작업하면서 남기는 임시 파일·스냅샷 같은 찌꺼기를 찾아 정리해 주는 도구예요. 전부 내 PC 안에서만 동작해요.",
+      "alternatives": [
+        "디스크 정리 도구"
+      ],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": "walle@walle",
+      "skill_names": [
+        "walle"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin marketplace add sidharthrajaram/walle",
+          "claude plugin install walle@walle"
+        ]
+      },
+      "caution": "파일을 지우는 도구라 삭제 전에 목록을 꼭 확인하세요."
+    },
+    {
+      "rank": 7,
+      "name": "unprompted",
+      "kind": "plugin",
+      "author": "mocasus",
+      "source_url": "https://github.com/mocasus/unprompted",
+      "source_type": "community",
+      "category": "프론트엔드",
+      "released_at": "2026-11-29",
+      "fresh": false,
+      "repeat": false,
+      "popularity": {
+        "metric": "github_stars",
+        "value": 719,
+        "weekly_delta": 503,
+        "weekly_delta_estimated": true,
+        "source": "https://github.com/mocasus/unprompted"
+      },
+      "is_update": false,
+      "summary_ko": "AI가 만든 흔한 디자인('AI 티') 대신 개성 있는 웹 디자인을 만들게 돕는 도구예요. 접근성 검사와 Tailwind·shadcn 내보내기를 지원해요.",
+      "alternatives": [
+        "frontend-design"
+      ],
+      "overlaps_with": [
+        "frontend-design",
+        "design"
+      ],
+      "has_hooks": false,
+      "plugin_id": "unprompted@unprompted",
+      "skill_names": [
+        "unprompted",
+        "unprompted-a11y",
+        "unprompted-code",
+        "unprompted-copywriting",
+        "unprompted-direction",
+        "unprompted-mobile",
+        "unprompted-telegram",
+        "unprompted-ui"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin marketplace add mocasus/unprompted",
+          "claude plugin install unprompted@unprompted"
+        ]
+      },
+      "caution": "주목받는 시기에 비해 지켜보는 사람(watchers)이 적어 아직 검증이 덜 됐어요."
+    },
+    {
+      "rank": 8,
+      "name": "inkworks",
+      "kind": "plugin",
+      "author": "Moh4696",
+      "source_url": "https://github.com/Moh4696/inkworks-skill",
+      "source_type": "community",
+      "category": "자료 정리",
+      "released_at": "2026-11-25",
+      "fresh": false,
+      "repeat": false,
+      "popularity": {
+        "metric": "github_stars",
+        "value": 931,
+        "weekly_delta": 466,
+        "weekly_delta_estimated": true,
+        "source": "https://github.com/Moh4696/inkworks-skill"
+      },
+      "is_update": false,
+      "summary_ko": "'어떻게 동작하는지'를 설명하는 인터랙티브 3D 페이지를 공학 도면처럼 만들어 주는 스킬이에요. 복잡한 내용을 눈으로 이해시키는 자료 만들기에 좋아요.",
+      "alternatives": [
+        "Visualize 스킬"
+      ],
+      "overlaps_with": [
+        "frontend-design"
+      ],
+      "has_hooks": false,
+      "plugin_id": "inkworks-skill@inkworks-skill",
+      "skill_names": [
+        "inkworks"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin marketplace add Moh4696/inkworks-skill",
+          "claude plugin install inkworks-skill@inkworks-skill"
+        ]
+      },
+      "caution": "공개 후 업데이트가 거의 없어요."
+    },
+    {
+      "rank": 9,
+      "name": "go-anything",
+      "kind": "plugin",
+      "author": "boracomet",
+      "source_url": "https://github.com/boracomet/go-anything",
+      "source_type": "community",
+      "category": "개발",
+      "released_at": "2026-12-02",
+      "fresh": true,
+      "repeat": false,
+      "popularity": {
+        "metric": "github_stars",
+        "value": 320,
+        "weekly_delta": 320,
+        "weekly_delta_estimated": true,
+        "source": "https://github.com/boracomet/go-anything"
+      },
+      "is_update": false,
+      "summary_ko": "내 앱을 Go 언어로 한 조각씩 다시 쓰고, 매 단계마다 원본과 결과가 같은지 확인해 주는 스킬이에요. TypeScript·Python·Rust·Java 등 여러 언어를 지원해요.",
+      "alternatives": [
+        "rust-anything",
+        "fast-anything"
+      ],
+      "overlaps_with": [],
+      "has_hooks": false,
+      "plugin_id": "go-anything@go-anything",
+      "skill_names": [
+        "go-anything"
+      ],
+      "install": {
+        "method": "plugin",
+        "commands": [
+          "claude plugin marketplace add boracomet/go-anything",
+          "claude plugin install go-anything@go-anything"
+        ]
+      },
+      "caution": "큰 코드를 바꾸는 작업이니 새 브랜치에서 시험해 보세요."
+    },
+    {
+      "rank": 10,
+      "name": "ratchet",
+      "kind": "skill",
+      "author": "itsthecsguy",
+      "source_url": "https://github.com/itsthecsguy/ratchet",
+      "source_type": "community",
+      "category": "개발",
+      "released_at": "2026-11-28",
+      "fresh": false,
+      "repeat": false,
+      "popularity": {
+        "metric": "github_stars",
+        "value": 487,
+        "weekly_delta": 310,
+        "weekly_delta_estimated": true,
+        "source": "https://github.com/itsthecsguy/ratchet"
+      },
+      "is_update": false,
+      "summary_ko": "CLAUDE.md·AGENTS.md·SKILL.md에 적은 규칙을 '검사 가능한 규칙'으로 바꿔 주는 도구예요. 스킬이 규칙을 잘 지키는지 타입 검사처럼 확인해요.",
+      "alternatives": [
+        "claude-md-improver"
+      ],
+      "overlaps_with": [
+        "claude-md-management"
+      ],
+      "has_hooks": false,
+      "plugin_id": null,
+      "skill_names": [
+        "repo-conventions",
+        "ts-service"
+      ],
+      "install": {
+        "method": "skill",
+        "commands": [
+          "npx skills add itsthecsguy/ratchet"
+        ]
+      },
+      "caution": "지켜보는 사람(watchers)이 거의 없어 아직 초기 단계예요."
     }
-  ],
-  "notes_ko": "이번 주는 skills.sh에 접속하지 못해(네트워크 제한) 공식 6 · 커뮤니티 4로 채웠어요. 공식은 지난주 스냅샷이 없어 누적 설치 수 기준이에요."
+  ]
 }
