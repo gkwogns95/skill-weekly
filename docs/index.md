@@ -79,7 +79,6 @@ claude plugin install skill-weekly@skill-weekly
 ## 지난 추천
 
 <!-- 최신 주가 맨 위 -->
-- [2026-12-07](weekly/2026-12-07.html)
 
 ## 알아두기
 

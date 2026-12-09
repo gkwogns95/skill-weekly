@@ -50,13 +50,20 @@ https://gkwogns95.github.io/skill-weekly/data/latest.json
 ```
 이번 주(2026-12-14) 추천 10개 — 새로움 6 · 비슷한 것 있음 3 · 이미 설치 1
 
-1. 🆕 이름 — 카테고리 · 인기: GitHub ★12.3k
+🏢 공식 (Anthropic 마켓플레이스 · 실제 설치 수)
+1. 🆕 이름 — 카테고리 · 설치 52.1만 (이번 주 +3,200)
    하는 일: ...
    대체: A, B · ⚠️ 자동 실행 코드(훅) 있음
-2. 🔁 이름 — ...
+📈 많이 설치된 스킬 (skills.sh)
+5. 🔁 이름 — 카테고리 · 설치 8.4만
    하는 일: ...
-   내 PC의 비슷한 스킬: superpowers:systematic-debugging
+   내게 있는 비슷한 스킬: superpowers:systematic-debugging
+🌱 새로 뜨는 커뮤니티 (GitHub)
+8. 🆕 이름 — 카테고리 · GitHub ★12.3k
+   하는 일: ...
 ```
+
+`source_type`(official / skills_sh / community)으로 묶는다. 이 값이 없는 옛 데이터는 묶지 않고 순서대로 보여 준다. 커뮤니티 항목은 "개인이 만든 새 저장소라 검증이 덜 됐어요"라고 묶음 제목 옆에 한 번만 알린다.
 
 마지막에 한 줄로 묻는다: "설치할 번호를 알려 주세요 (예: 1, 4). 안 하려면 '안 함'."
 
@@ -81,7 +88,9 @@ https://gkwogns95.github.io/skill-weekly/data/latest.json
 
 여기서는 `claude plugin ...`이나 `/plugin ...` 명령으로 설치할 수 없다. 명령을 실행하지 말고, 고른 항목마다 아래처럼 처리한다.
 
-**플러그인 항목** (`plugin_id`가 있고 `install.commands`에 `claude plugin marketplace add <owner>/<repo>`가 있음):
+**공식 플러그인** (`plugin_id`가 `@claude-plugins-official`로 끝남): **Customize → Plugins**에서 이름으로 찾아 켜기. 마켓플레이스를 추가할 필요가 없다.
+
+**그 밖의 플러그인 항목** (`plugin_id`가 있고 `install.commands`에 `claude plugin marketplace add <owner>/<repo>`가 있음):
 1. 왼쪽 메뉴의 **Customize → Plugins**로 가기
 2. "Personal plugins" 옆 **+** → **Add marketplace** → **Add from a repository**
 3. `<owner>/<repo>` 입력 (명령에 있던 값을 그대로 보여 준다)
