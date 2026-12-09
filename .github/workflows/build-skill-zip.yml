@@ -1,0 +1,37 @@
+# claude.ai 웹에 올리는 skill-weekly.zip을 SKILL.md가 바뀔 때마다 자동으로 다시 만든다.
+name: build skill zip
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "plugins/skill-weekly/skills/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build docs/skill-weekly.zip (skill folder at the top of the zip)
+        run: |
+          rm -f docs/skill-weekly.zip
+          cd plugins/skill-weekly/skills
+          zip -X -r ../../../docs/skill-weekly.zip skill-weekly
+          cd ../../..
+          unzip -l docs/skill-weekly.zip
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/skill-weekly.zip
+          if git diff --cached --quiet; then
+            echo "zip unchanged"
+          else
+            git commit -m "build: docs/skill-weekly.zip 다시 만들기"
+            git pull --rebase origin main
+            git push origin main
+          fi

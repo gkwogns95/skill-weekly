@@ -53,10 +53,28 @@ claude plugin install skill-weekly@skill-weekly
 2. 내게 설치된 스킬과 비교해서 **이미 있음 / 비슷한 것 있음 / 새로움**으로 알려 줘요.
 3. "1, 4번 설치"처럼 답하면 고른 것만 설치해요.
 
-### B. claude.ai 웹·앱 채팅만 쓰는 경우
+### B. claude.ai 웹·앱 채팅에서 쓰는 경우
 
-- 설정의 **Customize → Plugins**에 마켓플레이스를 추가하는 메뉴가 보이면 `gkwogns95/skill-weekly`를 추가하고 `skill-weekly`를 켜세요. 그다음 채팅에서 "이번 주 스킬 추천 보여줘"라고 하면 내 스킬과 비교해 줘요. (설치는 채팅에서 안 되고, 같은 메뉴에서 직접 추가해야 해요.)
-- 그 메뉴가 없으면 이 페이지에서 추천만 보면 돼요. 각 주 페이지에 설치 방법이 있어요.
+먼저 **설정 → 기능(Capabilities)** 에서 **코드 실행(파일 생성 및 편집)** 을 켜 주세요. 스킬은 이게 켜져 있어야 동작해요.
+
+**방법 1. 마켓플레이스로 추가 (업데이트가 자동으로 따라와요)**
+
+1. 왼쪽 메뉴 **Customize → Plugins**
+2. "Personal plugins" 옆 **+** → **Add marketplace** → **Add from a repository**
+3. `gkwogns95/skill-weekly` 입력
+4. 목록에서 **skill-weekly** 켜기
+
+**방법 2. ZIP 파일로 올리기 (방법 1 메뉴가 없을 때)**
+
+1. [skill-weekly.zip 내려받기](skill-weekly.zip)
+2. 왼쪽 메뉴 **Customize → Skills** → **+** → **Create skill** → **Upload a skill**
+3. 내려받은 ZIP을 그대로 올리기 (압축 풀지 마세요)
+
+이 방법은 스킬이 업데이트돼도 자동으로 바뀌지 않아요. 가끔 다시 내려받아 올려 주세요.
+
+**쓰는 법:** 새 채팅에서 **"이번 주 스킬 추천 보여줘"** 라고 하세요. 지금 내 Claude에 있는 스킬과 비교해 주고, 고른 것을 위 메뉴로 넣는 방법을 하나씩 알려 줘요. (웹에서는 Claude가 대신 설치할 수 없어서, 메뉴에서 직접 추가해야 해요.)
+
+목록을 못 가져온다고 하면, 이 링크를 채팅에 붙여 넣어 주세요: `https://gkwogns95.github.io/skill-weekly/data/latest.json`
 
 ## 지난 추천
 
