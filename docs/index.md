@@ -53,6 +53,8 @@ claude plugin install skill-weekly@skill-weekly
 2. 내게 설치된 스킬과 비교해서 **이미 있음 / 비슷한 것 있음 / 새로움**으로 알려 줘요.
 3. "1, 4번 설치"처럼 답하면 고른 것만 설치해요.
 
+**자동 업데이트 켜기 (한 번만):** Claude Code에서 `/plugin` 입력 → **Marketplaces** 탭 → **skill-weekly** 선택 → **auto-update** 켜기. 직접 추가한 마켓플레이스는 기본으로 꺼져 있어서 한 번 켜 줘야 해요. 켜 두면 세션을 시작하고 몇 분 안에 새 버전을 받아 와요. 안 켜도 `/skill-weekly`를 실행할 때마다 새 버전이 있는지 확인해서 업데이트해요.
+
 ### B. claude.ai 웹·앱 채팅에서 쓰는 경우
 
 먼저 **설정 → 기능(Capabilities)** 에서 **코드 실행(파일 생성 및 편집)** 을 켜 주세요. 스킬은 이게 켜져 있어야 동작해요.
@@ -63,6 +65,7 @@ claude plugin install skill-weekly@skill-weekly
 2. "Personal plugins" 옆 **+** → **Add marketplace** → **Add from a repository**
 3. `gkwogns95/skill-weekly` 입력
 4. 목록에서 **skill-weekly** 켜기
+5. 같은 마켓플레이스 메뉴에서 **Sync automatically** 를 켜면 새 버전이 자동으로 들어와요. (안 보이면 가끔 **Check for updates** 를 눌러 주세요.)
 
 **방법 2. ZIP 파일로 올리기 (방법 1 메뉴가 없을 때)**
 
@@ -83,6 +86,7 @@ claude plugin install skill-weekly@skill-weekly
 
 ## 알아두기
 
+- **추천 목록은 업데이트할 필요가 없어요.** 매주 새 목록을 그때그때 받아 와요. 업데이트가 필요한 건 `/skill-weekly` 프로그램 자체가 바뀔 때뿐이에요.
 - 인기 숫자는 설치 수가 있으면 설치 수, 없으면 GitHub 스타예요. 출처마다 기준이 달라서 대략적인 참고용이에요.
 - ⚠️ 표시가 있는 플러그인은 세션 시작 때 PC에서 코드를 자동으로 실행해요. 설치하기 전에 저장소를 한번 보세요.
 - 추천은 Claude가 자동으로 조사해서 만들어요. 틀린 내용이 있을 수 있어요.

@@ -12,6 +12,18 @@ description: 이번 주 추천 Claude 스킬·플러그인 10개를 가져와 �
 - **Claude Code**: 사용자 PC의 셸이 있고 `~/.claude/` 폴더가 있다. 4번의 "Claude Code에서" 방법으로 설치한다.
 - **claude.ai 웹·앱 채팅**: 셸이 없거나, 있어도 사용자 PC가 아닌 임시 실행 환경이다(`~/.claude/plugins/`가 없음). 4번의 "claude.ai에서" 방법을 쓴다.
 
+## 0-1. 이 스킬이 최신인지 확인 (Claude Code에서만, 짧게)
+
+1. `https://raw.githubusercontent.com/gkwogns95/skill-weekly/main/plugins/skill-weekly/.claude-plugin/plugin.json`의 `version`을 가져온다.
+2. `~/.claude/plugins/installed_plugins.json`의 `skill-weekly@skill-weekly` 항목의 `version`과 비교한다.
+3. 다르면 목록을 보여 주기 전에 업데이트한다(사용자가 이 스킬을 쓰는 것 자체가 이 스킬의 업데이트에 대한 동의다. 다른 플러그인은 건드리지 않는다):
+   - `claude plugin marketplace update skill-weekly`
+   - `claude plugin update skill-weekly@skill-weekly`
+   - 한 줄로 알린다: "skill-weekly를 <옛 버전> → <새 버전>으로 업데이트했어요. 바뀐 내용은 다음 실행부터 적용돼요."
+4. `~/.claude/settings.json`의 `extraKnownMarketplaces.skill-weekly.autoUpdate`가 `true`가 아니면, 결과 맨 끝에 한 줄로 안내만 한다(설정 파일은 고치지 않는다): "자동 업데이트를 켜려면 `/plugin` → Marketplaces → skill-weekly → 자동 업데이트(auto-update)를 켜세요."
+
+확인 중 오류가 나면 조용히 넘어가고 1번으로 간다.
+
 ## 1. 이번 주 목록 가져오기
 
 아래 주소 중 하나에서 JSON을 가져온다. 셸이 있으면 `curl -sL <주소>`를 먼저 시도하고, 안 되면 웹 가져오기 도구를 쓴다.
