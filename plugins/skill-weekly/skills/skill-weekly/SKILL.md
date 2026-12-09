@@ -19,13 +19,15 @@ https://raw.githubusercontent.com/gkwogns95/skill-weekly/main/docs/data/latest.j
 - 형식: `week`(주 시작일), `items[]`. 각 항목에 `rank`, `name`, `summary_ko`, `category`, `popularity`, `alternatives`, `has_hooks`, `install.commands`, `plugin_id`, `skill_names`, `caution`, `source_url`이 있다.
 - 가져오기에 실패하면 그 사실과 웹페이지 주소(https://gkwogns95.github.io/skill-weekly/)를 알려 주고 멈춘다.
 
-## 2. 이 PC에 설치된 것 파악하기
+## 2. 설치된 것 파악하기
 
 다음을 모두 합쳐 "설치된 목록"을 만든다.
 
 1. **지금 내 컨텍스트에 보이는 스킬 목록** (가장 정확하다. `플러그인:스킬` 형태 이름 포함)
 2. `~/.claude/plugins/installed_plugins.json`의 `plugins` 키 (예: `caveman@caveman`)
 3. `~/.claude/skills/` 아래 폴더 이름 (개인 스킬)
+
+2번과 3번 파일이 없으면(claude.ai 웹·앱 채팅이나 클라우드 환경) 1번만으로 비교하고, 그 사실을 한 줄로 알린다.
 
 ## 3. 비교해서 보여 주기
 
@@ -64,6 +66,11 @@ https://raw.githubusercontent.com/gkwogns95/skill-weekly/main/docs/data/latest.j
 - PowerShell: `Get-ChildItem "$env:LOCALAPPDATA\Claude-Data" -Recurse -Filter claude.exe -Depth 4 -ErrorAction SilentlyContinue | Select-Object -First 1 -ExpandProperty FullName`
 - 또는 `~/.local/bin/claude`
 - 그래도 없으면 명령어를 보여 주고, 사용자가 Claude Code 안에서 `/plugin marketplace add ...`, `/plugin install ...`로 직접 입력하게 안내한다.
+
+**claude.ai 웹·앱 채팅에서 실행 중일 때** (셸이 없거나, 사용자 PC가 아닌 환경): 여기서는 설치 명령을 실행해도 사용자에게 설치되지 않는다. 실행하지 말고, 고른 항목마다 이렇게 안내한다.
+- 플러그인(`plugin_id`가 있음): 설정의 Customize → Plugins에서 마켓플레이스 `<owner>/<repo>`를 추가하고 그 플러그인을 켜기. 그 메뉴가 없으면 Claude Code에서 아래 명령을 입력하기.
+- 스킬만 있는 항목: Claude Code에서 설치 명령을 쓰거나 `source_url`의 설치 방법을 따르기.
+- `/plugin ...` 명령은 claude.ai 일반 채팅창에서는 동작하지 않는다고 분명히 알린다.
 
 `has_hooks`가 true인 항목은 설치 전에 한 줄로 알린다: "이 플러그인은 세션 시작 때 내 PC에서 코드를 자동 실행해요."
 

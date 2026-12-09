@@ -19,9 +19,25 @@ title: 주간 Claude 스킬 추천
 9. Visualize — 한 줄 요청을 단계별로 넘겨 보는 시각 설명 자료로 바꿔 주는 스킬이에요.
 10. skill-distill — 좋은 작업 세션을 작은 오픈 모델도 따라 할 수 있는 스킬로 정리(증류)해 주는 스킬이에요.
 
-## 내 PC와 비교해서 설치하기
+## 내 스킬과 비교해서 설치하기 (`/skill-weekly`)
 
-처음 한 번만, PowerShell(또는 터미널)에서 두 줄을 실행하세요.
+`/skill-weekly`는 **Claude Code** 플러그인이에요. 쓰는 곳에 따라 설치 방법이 달라요.
+
+> ⚠️ **claude.ai 일반 채팅창에 `/plugin ...`을 입력하면 아무 일도 안 일어나요.** 그건 Claude Code 명령이에요. 아래에서 내가 쓰는 곳을 골라 따라 하세요.
+
+### A. Claude Code를 쓰는 경우 (터미널 · 데스크톱 앱의 Code 탭 · VS Code/JetBrains)
+
+Claude Code 입력창에 한 줄씩 입력하세요.
+
+```
+/plugin marketplace add gkwogns95/skill-weekly
+```
+
+```
+/plugin install skill-weekly@skill-weekly
+```
+
+또는 PowerShell·터미널에서 이렇게 해도 같아요.
 
 ```powershell
 claude plugin marketplace add gkwogns95/skill-weekly
@@ -31,13 +47,16 @@ claude plugin marketplace add gkwogns95/skill-weekly
 claude plugin install skill-weekly@skill-weekly
 ```
 
-그다음부터는 Claude Code에서 `/skill-weekly`를 입력하면 됩니다.
+새 세션을 열고 `/skill-weekly`를 입력하면:
 
 1. 이번 주 추천 10개를 가져와요.
-2. 내 PC에 이미 설치된 스킬과 비교해서 **이미 있음 / 비슷한 것 있음 / 새로움**으로 알려 줘요.
+2. 내게 설치된 스킬과 비교해서 **이미 있음 / 비슷한 것 있음 / 새로움**으로 알려 줘요.
 3. "1, 4번 설치"처럼 답하면 고른 것만 설치해요.
 
-`claude` 명령을 찾을 수 없다고 나오면 Claude Code 안에서 `/plugin marketplace add gkwogns95/skill-weekly`를 입력하고, 이어서 `/plugin install skill-weekly@skill-weekly`를 입력해도 됩니다.
+### B. claude.ai 웹·앱 채팅만 쓰는 경우
+
+- 설정의 **Customize → Plugins**에 마켓플레이스를 추가하는 메뉴가 보이면 `gkwogns95/skill-weekly`를 추가하고 `skill-weekly`를 켜세요. 그다음 채팅에서 "이번 주 스킬 추천 보여줘"라고 하면 내 스킬과 비교해 줘요. (설치는 채팅에서 안 되고, 같은 메뉴에서 직접 추가해야 해요.)
+- 그 메뉴가 없으면 이 페이지에서 추천만 보면 돼요. 각 주 페이지에 설치 방법이 있어요.
 
 ## 지난 추천
 
